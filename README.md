@@ -28,3 +28,7 @@ The current build has passed simulator, diagnostic, and headless UI checks. This
 Thanks for helping bring R-Team OC to Linux.
 
 — ShrimpBrime
+
+## Support development
+
+If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
