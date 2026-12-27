@@ -29,6 +29,11 @@ Thanks for helping bring R-Team OC to Linux.
 
 — ShrimpBrime
 
+## Related tools
+
+- [R-Team OC](https://github.com/ShrimpBrime/R-Team-OC) — AMD Radeon tuning and live GPU telemetry on Windows.
+- [Warp Core PhysX Bench](https://github.com/ShrimpBrime/Warp_Core_Physx_Bench) — CPU, CUDA, and Vulkan physics benchmarking.
+
 ## Support development
 
 If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
